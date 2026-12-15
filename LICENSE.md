@@ -8,7 +8,7 @@ Full legal text: <https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode>
 Summary: <https://creativecommons.org/licenses/by-nc-sa/4.0/>
 
 You may copy and redistribute this edition in any medium or format, provided that:
-you credit Eliran Wong, link the project (<https://github.com/eliranwong/LXX-Rahlfs-1935>),
+you credit Eliran Wong, link the project (<https://github.com/accordbible/greek-septuagint>),
 indicate what changes you made, and distribute your derivative under the same license.
 Commercial use requires separate permission — contact via the project page.
 

@@ -8,7 +8,7 @@ BibleMate `.bible` 格式發佈，供 [AccordBible](https://accordbible.org) / [
 
 **版本 1 · 2026-12-15**
 **譯者：** Eliran Wong（黃以蘭）及 AI 協作
-**源專案：** <https://github.com/eliranwong/LXX-Rahlfs-1935>
+**源專案：** <https://github.com/accordbible/greek-septuagint>
 
 ---
 
@@ -17,7 +17,7 @@ BibleMate `.bible` 格式發佈，供 [AccordBible](https://accordbible.org) / [
 | 檔案 | 內容 | 卷數／經文 | 註釋 |
 | --- | --- | --- | --- |
 | [`ABT-LXX-TC.bible`](ABT-LXX-TC.bible) | **研讀版**（建議）：全本 54 卷繁體中文，含全部 13 類註釋 | 54 卷 · 28,861 節 | 19,162 |
-| [`ABT-LXX-TC-a.bible`](ABT-LXX-TC-a.bible) | 希臘文別本（約書亞 A 卷、士師記 A 卷、多比傳 S 本、但以理書帖奧多田本、蘇撒拿傳、彼勒與大龍） | 6 卷 · 1,475 節 | 204 |
+| [`ABT-LXX-TC-a.bible`](ABT-LXX-TC-a.bible) | 希臘文別本（約書亞 A 卷、士師記 A 卷、多比傳 S 本、但以理書帖奧多田本、蘇撒拿傳、彼勒與大龍） | 6 卷 · 1,475 節 | 328 |
 
 英文版見 [ABT-LXX](https://github.com/accordbible/ABT-LXX)；簡體中文版見
 [ABT-LXX-SC](https://github.com/accordbible/ABT-LXX-SC)。
@@ -102,4 +102,4 @@ Troidl 之修訂（Open Scriptures）。完整致謝見各檔「詳情 ▸ 資�
 ## 引用格式
 
 Eliran Wong, *Accord Bible Translation — LXX（拉爾弗斯 1935）繁體中文*, ABT-LXX-TC, 版本 1,
-<https://github.com/accordbible/ABT-LXX-TC>（源：<https://github.com/eliranwong/LXX-Rahlfs-1935>）。
+<https://github.com/accordbible/ABT-LXX-TC>（源：<https://github.com/accordbible/greek-septuagint>）。
