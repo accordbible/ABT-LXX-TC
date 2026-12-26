@@ -189,7 +189,7 @@ Hierosolyma→Jerusalem、Iermias→Jeremiah 等），應用於各檔與詞表�
 
 ## 授權與底本致謝
 
-本版可依下列授權條款**自由進行數位／電子發佈**（須具名出處、聲明修改、以相同條款發佈衍生作品）。凡涉及**實體印刷出版**（或商業用途），請先來信聯絡 Eliran Wong（<support@gospelchurch.org>）取得授權。
+本版可依下列授權條款**自由進行數位／電子發佈**（須具名出處、聲明修改、以相同條款發佈衍生作品）。凡涉及**實體印刷出版**（或商業用途），請先來信聯絡 Eliran Wong（<support@accordbible.org>）取得授權。
 
 <a href="https://github.com/accordbible/ABT-LXX-TC">Accord Bible Translation - Septuagint</a> © 2026 by <a href="https://github.com/accordbible">Eliran Wong</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
 
