@@ -14,7 +14,7 @@ headings, paragraph and poetic lineation, published as BibleMate `.bible` files 
 [AccordBible](https://accordbible.org) /
 [BibleMate AI](https://github.com/eliranwong/biblemate) ecosystem.
 
-**Version 1 · 2026-12-15**
+**Version 1.1 · 2026-12-26**
 **Translation:** Eliran Wong, assisted by multiple AI models
 **Source project:** <https://github.com/accordbible/greek-septuagint>
 **Full documentation (English):** see the sibling English repo
@@ -72,6 +72,22 @@ it follows the Septuagint or the Hebrew. Via
 [BibleMate AI](https://github.com/eliranwong/biblemate) the word tags connect to parallel
 morphology, Hebrew and lexicon data.
 
+## v1.1 Lexical & Tag-Alignment Audit (2026-12-26)
+
+An automated lexicon audit scanned all 623,693 Greek-to-Chinese word mappings against **BDAG**
+and **LSJ**, flagging only 7 rows (`0.001%`) — all 7 confirmed and applied in `ABT-LXX-TC.bible`
+while preserving all 19,162 study notes:
+
+- **Group TC-1 (3 pure `<en id="wl…">` tag-boundary fixes, 0 plain-text changes):** `Exod 2:16`,
+  `Exod 3:6`, `Exod 22:15`.
+- **Group TC-2 (4 LXX Greek lexical fixes, synchronized with `ABT-LXX v1.1`):** `Gen 8:11`
+  (`折下來的橄欖葉` → `橄欖葉小枝`), `Job 20:26` (`無人點燃的` → `無法撲滅的`), `Prov 21:18`
+  (`渣滓` → `贖價`), `3 Macc 5:17` (`長久地尊崇眼前的宴飲` → `在眼前的宴飲中長久地受到禮遇`).
+
+Full case-by-case review and before/after diffs:
+[`LEXICAL_AUDIT_v1.1.md`](LEXICAL_AUDIT_v1.1.md) ·
+[繁體中文 (`LEXICAL_AUDIT_v1.1-TC.md`)](LEXICAL_AUDIT_v1.1-TC.md).
+
 ## License and base text
 
 **LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026,
@@ -83,5 +99,5 @@ file's Details ▸ Information.
 ## How to cite
 
 Eliran Wong, *Accord Bible Translation 同心聖經譯本 — LXX (Rahlfs 1935), Traditional Chinese*,
-ABT-LXX-TC, version 1, <https://github.com/accordbible/ABT-LXX-TC>
+ABT-LXX-TC, version 1.1, <https://github.com/accordbible/ABT-LXX-TC>
 (source: <https://github.com/accordbible/greek-septuagint>).

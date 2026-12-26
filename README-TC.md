@@ -8,7 +8,7 @@
 BibleMate `.bible` 格式發佈，供 [AccordBible](https://accordbible.org) / [BibleMate AI](https://github.com/eliranwong/biblemate)
 生態系統使用。
 
-**版本 1 · 2026-12-15**
+**版本 1.1 · 2026-12-26**
 **譯者：** Eliran Wong（黃以蘭）及 AI 協作
 **源專案：** <https://github.com/accordbible/greek-septuagint>
 
@@ -173,6 +173,15 @@ Hierosolyma→Jerusalem、Iermias→Jeremiah 等），應用於各檔與詞表�
 **9 · 中文版。** 繁體版由希臘文以同一固定原則直譯；19,162 條註釋以同一核驗系列映中文；簡體版
 由繁體版經標準化多次驗證轉換生成，並非盲目碼位替換。
 
+**10 · 審核四：BDAG／LSJ 詞典校核與詞級標記審核（v1.1，2026 年 12 月）。** 自動化詞典審核掃描
+全本 623,693 筆希臘文與繁體中文對應，僅標出 7 處（0.001%），經直接查證 BDAG／LSJ 後全部確認並
+套用於 `ABT-LXX-TC.bible`（完整保留全部 19,162 條註釋）：**Group TC-1（3 處純詞級標記校正，經文
+純文字零變動）**為出 2:16、出 3:6、出 22:15；**Group TC-2（4 處希臘文詞義修正，與 `ABT-LXX v1.1`
+同步）**為創 8:11（`橄欖葉小枝`）、伯 20:26（`無法撲滅的`）、箴 21:18（`贖價`）、瑪三 5:17（`在
+眼前的宴飲中長久地受到禮遇`）。完整逐案覆核與修訂前後對照見
+[`LEXICAL_AUDIT_v1.1-TC.md`](LEXICAL_AUDIT_v1.1-TC.md)（英文版見
+[`LEXICAL_AUDIT_v1.1.md`](LEXICAL_AUDIT_v1.1.md)）。
+
 ## 授權與底本致謝
 
 **LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026，
@@ -184,5 +193,5 @@ Troidl 之修訂（Open Scriptures）。完整致謝見各檔「詳情 ▸ 資�
 
 ## 引用格式
 
-Eliran Wong, *Accord Bible Translation — LXX（拉爾弗斯 1935）繁體中文*, ABT-LXX-TC, 版本 1,
+Eliran Wong, *Accord Bible Translation — LXX（拉爾弗斯 1935）繁體中文*, ABT-LXX-TC, 版本 1.1,
 <https://github.com/accordbible/ABT-LXX-TC>（源：<https://github.com/accordbible/greek-septuagint>）。
