@@ -2,17 +2,22 @@
 
 **Languages:** English ([this file](README.md)) · [繁體中文 (README-TC.md)](README-TC.md)
 
-# ABT-LXX-TC — Accord Bible Translation 同心聖經譯本
+# ABT-LXX-TC — 同心聖經七十士譯本 (Accord Bible Translation)
 
 **English release note · 繁體中文版說明請讀 [README-TC.md](README-TC.md)**
 
-**Accord Bible Translation (同心聖經譯本) — Septuagint, Traditional Chinese (Rahlfs 1935).**
+**Accord Bible Translation — Septuagint, Traditional Chinese (同心聖經七十士譯本, Rahlfs 1935).**
 A complete Traditional Chinese translation of the entire Septuagint, made **directly from the
 Greek** of Alfred Rahlfs' standard 1935 edition — all 54 books, *including* the deuterocanonical
 books — with word-level Greek alignment, 13 types of study notes (**19,162 notes**), section
 headings, paragraph and poetic lineation, published as BibleMate `.bible` files for the
 [AccordBible](https://accordbible.org) /
 [BibleMate AI](https://github.com/eliranwong/biblemate) ecosystem.
+
+**Editions:**
+- English: <https://github.com/accordbible/ABT-LXX>
+- Traditional Chinese (繁體中文 · 同心聖經七十士譯本): <https://github.com/accordbible/ABT-LXX-TC> *(this repository)*
+- Simplified Chinese (简体中文 · 同心圣经七十士译本): <https://github.com/accordbible/ABT-LXX-SC>
 
 **Version 1.1 · 2026-12-26**
 **Translation:** Eliran Wong, assisted by multiple AI models
@@ -98,6 +103,6 @@ file's Details ▸ Information.
 
 ## How to cite
 
-Eliran Wong, *Accord Bible Translation 同心聖經譯本 — LXX (Rahlfs 1935), Traditional Chinese*,
+Eliran Wong, *同心聖經七十士譯本 (Accord Bible Translation — LXX Rahlfs 1935, Traditional Chinese)*,
 ABT-LXX-TC, version 1.1, <https://github.com/accordbible/ABT-LXX-TC>
 (source: <https://github.com/accordbible/greek-septuagint>).

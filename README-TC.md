@@ -2,11 +2,16 @@
 
 **Languages:** English ([this file](README.md)) · [繁體中文](README-TC.md)
 
-**Accord Bible Translation — 七十士譯本（拉爾弗斯 1935）繁體中文版。** 由希臘文拉爾弗斯 1935
+**同心聖經七十士譯本（拉爾弗斯 1935）繁體中文版。** 由希臘文拉爾弗斯 1935
 標準版**直接譯出**的全本《七十士譯本》現代中文譯本——涵蓋全部 54 卷（**包括次經各卷**），
 逐詞對齊希臘文原文，附 13 類學習註釋（**19,162 條註釋**）、段落標題、詩歌分行，以
 BibleMate `.bible` 格式發佈，供 [AccordBible](https://accordbible.org) / [BibleMate AI](https://github.com/eliranwong/biblemate)
 生態系統使用。
+
+**版本系列：**
+- 英文版：<https://github.com/accordbible/ABT-LXX>
+- 繁體中文版（同心聖經七十士譯本）：<https://github.com/accordbible/ABT-LXX-TC>（本倉庫）
+- 簡體中文版（同心圣经七十士译本）：<https://github.com/accordbible/ABT-LXX-SC>
 
 **版本 1.1 · 2026-12-26**
 **譯者：** Eliran Wong（黃以蘭）及 AI 協作
@@ -193,5 +198,5 @@ Troidl 之修訂（Open Scriptures）。完整致謝見各檔「詳情 ▸ 資�
 
 ## 引用格式
 
-Eliran Wong, *Accord Bible Translation — LXX（拉爾弗斯 1935）繁體中文*, ABT-LXX-TC, 版本 1.1,
+Eliran Wong, *同心聖經七十士譯本（拉爾弗斯 1935）繁體中文*, ABT-LXX-TC, 版本 1.1,
 <https://github.com/accordbible/ABT-LXX-TC>（源：<https://github.com/accordbible/greek-septuagint>）。
