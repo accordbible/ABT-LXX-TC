@@ -93,13 +93,13 @@ Full case-by-case review and before/after diffs:
 [`LEXICAL_AUDIT_v1.1.md`](LEXICAL_AUDIT_v1.1.md) ·
 [繁體中文 (`LEXICAL_AUDIT_v1.1-TC.md`)](LEXICAL_AUDIT_v1.1-TC.md).
 
-## License and base text
+## License
 
-**LXX-Rahlfs-1935** by Eliran Wong, Copyright 2017–2026,
-[CC BY-NC-SA 4.0](LICENSE.md). Copy and share with credit, changes declared, share-alike;
-commercial use needs permission through the project page. Base text: CATSS/CCAT Septuagint
-morphology (TLG · CATSS), corrections by James Tauber and David Troidl — full credits in each
-file's Details ▸ Information.
+You may freely distribute this edition **digitally** with proper credit and attribution under the license below. For **printed publishing** (or commercial use), please contact Eliran Wong at <support@gospelchurch.org> for permission.
+
+<a href="https://github.com/accordbible/ABT-LXX-TC">Accord Bible Translation - Septuagint</a> © 2026 by <a href="https://github.com/accordbible">Eliran Wong</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+
+See [LICENSE.md](LICENSE.md) for full details. Base text: CATSS/CCAT Septuagint morphology (TLG · CATSS), corrections by James Tauber and David Troidl — full credits in each file's Details ▸ Information.
 
 ## How to cite
 
