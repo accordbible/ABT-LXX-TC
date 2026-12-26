@@ -1,6 +1,6 @@
 """Workflow: generate concise, editorial Traditional Chinese section headings (not opening-sentence clips)."""
 import json, os
-R = '/home/eliran/dev/LXX-Rahlfs-1935/17_Chinese_translation'
+R = '~/dev/LXX-Rahlfs-1935/17_Chinese_translation'
 tasks = json.load(open(R + '/work/tc_heading_tasks.json', encoding='utf8'))
 B = 30; batches = [tasks[i:i + B] for i in range(0, len(tasks), B)]
 out_dir = R + '/work/tc_headings'; os.makedirs(out_dir, exist_ok=True)

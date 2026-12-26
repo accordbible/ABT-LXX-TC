@@ -4,7 +4,7 @@ DATA_JSON: {id: {'segs': [{'g': int, 't': str}, ...], 'note': str, ...}}
 """
 import json, re, sys, collections
 
-R = '/home/eliran/dev/LXX-Rahlfs-1935/17_Chinese_translation'
+R = '~/dev/LXX-Rahlfs-1935/17_Chinese_translation'
 T = {json.loads(l)['id']: json.loads(l) for l in open(R + '/work/tc_tasks.jsonl', encoding='utf8')}
 D = json.load(open(sys.argv[1], encoding='utf8'))
 

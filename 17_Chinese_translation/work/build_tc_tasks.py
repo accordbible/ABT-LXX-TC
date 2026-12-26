@@ -1,7 +1,7 @@
 """Build work/tc_tasks.jsonl for all 30,336 verses (28,861 main + 1,475 alternate)."""
 import sqlite3, json, csv, collections
 
-D = '/home/eliran/dev/LXX-Rahlfs-1935/21_new_lxx_updates'
+D = '~/dev/LXX-Rahlfs-1935/21_new_lxx_updates'
 books = {int(r['book']): r['name_tc'] for r in csv.DictReader(open('book_names_tc.tsv', encoding='utf8'), delimiter='\t')}
 names = {r['lexeme']: r['tc_name'] for r in csv.DictReader(open('names_lxx_tc.tsv', encoding='utf8'), delimiter='\t') if r['tc_name']}
 

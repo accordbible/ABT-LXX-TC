@@ -1,6 +1,6 @@
 """Workflow: complete names_lxx_tc.tsv for unmatched proper nouns."""
 import csv, json, os
-R = '/home/eliran/dev/LXX-Rahlfs-1935/17_Chinese_translation'
+R = '~/dev/LXX-Rahlfs-1935/17_Chinese_translation'
 rows = list(csv.DictReader(open(R + '/work/names_draft.tsv', encoding='utf8'), delimiter='\t'))
 todo = [r for r in rows if not r['tc_name']]
 B = 120; batches = [todo[i:i + B] for i in range(0, len(todo), B)]

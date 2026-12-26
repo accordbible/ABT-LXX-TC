@@ -3,7 +3,7 @@ args: out_dir, model, wave, budget (greek words per batch), ids_file (optional),
       mode ('translate' default, or 'repair' with current_file & repair_file)
 Outputs per batch: [{id, segs:[[greek_num_or_0, text], ...], flag:'same'|'light'|'heavy', note:str}]"""
 import json, os
-R = '/home/eliran/dev/LXX-Rahlfs-1935/17_Chinese_translation'
+R = '~/dev/LXX-Rahlfs-1935/17_Chinese_translation'
 glossary = open(R + '/translators_notes/glossary.md', encoding='utf8').read()
 T = [json.loads(l) for l in open(R + '/work/tc_tasks.jsonl', encoding='utf8')]
 idx = {t['id']: i for i, t in enumerate(T)}

@@ -2,7 +2,7 @@
 args: ids_file, data_file, out_dir, model, wave, budget
 Outputs per batch: [{id, changes:[[seg_index_1based, new_greek_num], ...]}]"""
 import json, os
-R = '/home/eliran/dev/LXX-Rahlfs-1935/17_Chinese_translation'
+R = '~/dev/LXX-Rahlfs-1935/17_Chinese_translation'
 T = {json.loads(l)['id']: json.loads(l) for l in open(R + '/work/tc_tasks.jsonl', encoding='utf8')}
 DATA = json.load(open(args['data_file'], encoding='utf8'))
 ids = json.load(open(args['ids_file']))
